@@ -1,0 +1,25 @@
+<template>
+  <div>
+    <!--  -->
+  </div>
+</template>
+
+<script setup>
+  ///// imports /////
+
+  ///// page meta /////
+
+  ///// props/emits /////
+
+  ///// refs /////
+
+  ///// composables/stores /////
+
+  ///// computed /////
+
+  ///// watchers /////
+
+  ///// functions /////
+
+  ///// lifecycle /////
+</script>

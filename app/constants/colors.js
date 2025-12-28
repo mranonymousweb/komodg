@@ -1,0 +1,42 @@
+const colors = {
+  primary: "#000",
+  secondary: "#5143d0",
+  tertiary: "#300178",
+  success: "#02ab69",
+  "dark-gray": "#17181c",
+  "light-gray": "#B1B1B1",
+  // "light-blue": "#e6ebf5",
+  "product-special": "#f55e19",
+  "product-text": "#5c5c5c",
+  "gray-2": " #d2d1da",
+  "soft-black": "#757575",
+  "dark-black-transparent": "#424242cc",
+  "blue-frost": "#c0cbf9",
+  "blue-soft-frost": "#d8dfff",
+  "blue-haze": "#8d9cf4",
+  error: "red",
+  "soft-white": "#f3f5fa",
+  transparent: "transparent",
+  yellow: "#f5a354",
+  white: "#fff",
+  black: "#000",
+  "icy-blue": "#F5F5FF",
+  "tomato-red": "#FF725E",
+  // "light-red": "#DF113C",
+  tomato: "#FF4340",
+  "light-green": "#e2fde2",
+  "light-gray-2": "#E0E0E0",
+  "dark-gray-2": "#F5F5F5",
+
+  "green-1": "#37BFA2",
+
+  "light-red": "#fff6ec",
+  "light-orange": "#f9f9d9",
+  "light-pink": "#ffeae9",
+  "light-blue": "#ecf0ff",
+  "light-yellow": "#f9f9d9",
+
+  "grabit-green": "#4b5966",
+};
+
+export { colors };

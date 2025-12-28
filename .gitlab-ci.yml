@@ -1,0 +1,20 @@
+ESLint:
+  image: node:20
+  script:
+    - rm -f ./package-lock.json
+    - npm install -g eslint
+    - npm install --save
+    # - npm run build
+    - eslint .
+  except:
+    - develop
+    - master
+
+MR:
+  before_script:
+    - chmod +x ./mr.sh
+  script:
+    - HOST=${CI_PROJECT_URL} CI_PROJECT_ID=${CI_PROJECT_ID} CI_COMMIT_REF_NAME=${CI_COMMIT_REF_NAME} GITLAB_USER_ID=${GITLAB_USER_ID} VIANA_TOKEN=${VIANA_TOKEN} ./mr.sh
+  except:
+    - develop
+    - master

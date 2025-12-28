@@ -1,0 +1,370 @@
+@mixin outlined-hover-btn($color) {
+  & {
+    transition: var(--btn-transition) !important;
+    color: $color;
+  }
+
+  &:hover {
+    background-color: $color;
+  }
+}
+
+html,
+.add-more-item {
+  direction: rtl;
+}
+
+div,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+small,
+.font-Poppins {
+  font-family: "Yekan Bakh Fanum" !important;
+}
+
+.gi-bnr-info {
+  margin-left: auto;
+}
+
+.gi-product-inner .gi-pro-option {
+  bottom: -20px;
+}
+
+.gi-product-inner:hover .gi-pro-option {
+  opacity: 1;
+  bottom: -10px;
+  background: #fff;
+}
+
+.justify-left {
+  justify-content: left;
+}
+
+.slick-list,
+.owl-carousel {
+  direction: ltr;
+}
+
+.slick-slide {
+  float: left !important;
+}
+
+@media (max-width: 991px) {
+  .gi-product-inner .gi-pro-option {
+    background-color: #fff;
+    bottom: -10px;
+  }
+}
+
+@mixin radial-bg(
+  $opacity1: 0.5,
+  $opacity2: 0.5,
+  $width: 35%,
+  $height: 100%,
+  $x1: 40%,
+  $x2: 60%,
+  $y: 50%
+) {
+  position: relative;
+
+  & > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  &::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background:
+      radial-gradient(
+        ellipse #{$width} #{$height} at #{$x1} #{$y},
+        rgba(116, 52, 182, $opacity1),
+        rgba(98, 88, 203, $opacity2),
+        rgba(245, 247, 251, 0),
+        transparent 70%
+      ),
+      radial-gradient(
+        ellipse #{$width} #{$height} at #{$x2} #{$y},
+        rgba(98, 88, 203, $opacity1),
+        rgb(76, 101, 138, $opacity2),
+        rgba(245, 247, 251, 0),
+        transparent 70%
+      ),
+      #e6ebf5;
+    filter: blur(130px);
+    z-index: 0;
+  }
+}
+
+.background {
+  @include radial-bg(0.5, 0.5);
+}
+
+.background-text-box {
+  @include radial-bg(0.3, 0.2, 100%, 200%);
+}
+
+.iconify {
+  display: block !important;
+}
+
+.card-shadow {
+  box-shadow: 0 0 5px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.dialog-borders {
+  border: 0.25rem solid var(--secondary) !important;
+}
+
+.with-transition {
+  transition: var(--btn-transition);
+}
+
+.form {
+  &-inputs {
+    padding: 0.25rem;
+  }
+
+  &-outlined {
+    outline: 0 !important;
+    @apply input input-sm input-bordered relative flex items-center rounded-12 transition-all;
+    height: 100%;
+  }
+
+  &-filled {
+    outline: 0 !important;
+    @apply input input-sm relative flex items-center bg-gray-100 transition-all focus-within:border-transparent;
+    height: 100%;
+  }
+}
+
+.fix-img-width img {
+  max-width: 100%;
+  height: unset;
+}
+
+.global-breakpoint {
+  max-width: 1600px;
+  width: 100%;
+  margin: 0 auto;
+}
+.wrap-anywhere {
+  overflow-wrap: anywhere !important;
+}
+
+.pulse-effect {
+  box-shadow: 0 0 0 rgba(82, 67, 15, 0.8);
+  animation: pulse-animation 0.9s infinite;
+}
+
+@-webkit-keyframes pulse-animation {
+  0% {
+    -webkit-box-shadow: 0 0 0 0 rgba(75, 64, 24, 0.4);
+  }
+
+  70% {
+    -webkit-box-shadow: 0 0 0 30px rgba(204, 169, 44, 0);
+  }
+
+  100% {
+    -webkit-box-shadow: 0 0 0 0 rgba(204, 169, 44, 0);
+  }
+}
+
+@keyframes pulse-animation {
+  0% {
+    -moz-box-shadow: 0 0 0 0 rgba(91, 79, 39, 0.4);
+    box-shadow: 0 0 0 0 rgba(47, 43, 27, 0.4);
+  }
+
+  70% {
+    -moz-box-shadow: 0 0 0 30px rgba(204, 169, 44, 0);
+    box-shadow: 0 0 0 30px rgba(204, 169, 44, 0);
+  }
+
+  100% {
+    -moz-box-shadow: 0 0 0 0 rgba(204, 169, 44, 0);
+    box-shadow: 0 0 0 0 rgba(204, 169, 44, 0);
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: flex !important;
+  }
+}
+
+.Vue-Toastification {
+  &__toast-body {
+    font-family: var(--base-font-family);
+    font-size: 0.85rem !important;
+    direction: rtl !important;
+  }
+
+  &__container {
+    direction: ltr !important;
+  }
+}
+
+.btn-hover {
+  @apply border-0 bg-primary text-white;
+
+  &:hover {
+    @apply border-0 bg-[#dbe5f8] text-primary;
+  }
+}
+
+.z-bg {
+  & > *,
+  & {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+.grab {
+  cursor: grab;
+
+  &:active {
+    cursor: grabbing;
+  }
+}
+
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+.background-linear {
+  &::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(
+      258.5deg,
+      rgba(73, 138, 234, 0.3) 5.15%,
+      rgba(98, 88, 203, 0.3) 58.88%
+    );
+
+    filter: blur(0px);
+    z-index: -2;
+  }
+
+  &::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(243, 245, 250, 0.3);
+    z-index: -1;
+  }
+}
+
+// rounded
+.rounded-bottom {
+  border-bottom-right-radius: 16px !important;
+  border-bottom-left-radius: 16px !important;
+}
+
+// border
+.border-white {
+  @apply border-2 border-soft-white;
+}
+
+// scroll
+.scroll {
+  &::-webkit-scrollbar {
+    height: 2px !important;
+    width: 10px !important;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #d6d6d6 !important;
+    opacity: 0.7 !important;
+    border-radius: 50px !important;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: var(--blue-haze) !important;
+    border-radius: 50px !important;
+    background-clip: content-box;
+    border: 3px solid transparent !important;
+  }
+}
+
+pre {
+  direction: ltr;
+}
+
+.html-styles {
+  menu,
+  ol,
+  ul {
+    list-style: inherit;
+    margin: revert;
+    padding: revert;
+  }
+
+  tr {
+    border-width: revert;
+    border-style: revert;
+    border-color: revert;
+  }
+
+  // styles
+  .table-of-contents {
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    margin: 10px auto;
+    max-height: 500px;
+    overflow-y: auto;
+  }
+
+  .table-of-contents-title {
+    font-weight: 700;
+    font-size: 1rem;
+  }
+
+  .table-of-contents > p {
+    margin: 10px auto;
+  }
+
+  .table-of-contents > p > a {
+    font-size: 0.9rem;
+    line-height: 1;
+  }
+
+  .table-of-contents a,
+  .table-of-contents a span,
+  .table-of-contents a strong {
+    font-weight: 400 !important;
+    color: #32b4fd !important;
+    font-size: 0.9rem !important;
+  }
+}
+
+.ltr {
+  direction: ltr !important;
+}
+
+.rtl {
+  direction: rtl !important;
+}

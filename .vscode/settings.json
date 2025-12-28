@@ -1,0 +1,45 @@
+{
+  // CAUTION: DON'T CHANGE THESE SETTINGS AT ALL!!!
+  "nuxtr.defaultPackageManager": "NPM",
+  "nuxtr.vueFiles.firstTag": "template",
+  "nuxtr.vueFiles.script.type": "setup",
+  "nuxtr.vueFiles.style.addStyleTag": true,
+  "nuxtr.vueFiles.style.alwaysScoped": true,
+  "nuxtr.vueFiles.template.defaultLanguage": "html",
+  "nuxtr.openItemsAfterCreation": true,
+  "nuxtr.piniaFiles.defaultTemplate": "setup",
+  "nuxtr.vueFiles.script.defaultLanguage": "js",
+  "nuxtr.vueFiles.style.defaultLanguage": "scss",
+  "nuxtr.vueFiles.pages.defaultTemplate": "default.page-template",
+  "nuxtr.vueFiles.components.defaultTemplate": "default.component-template",
+  "javascript.preferGoToSourceDefinition": true,
+  "editor.gotoLocation.multipleDefinitions": "goto",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "notebook.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnPaste": false,
+  "editor.formatOnSave": true,
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "never",
+    "source.addMissingImports.ts": "never",
+    "source.removeUnusedImports": "explicit"
+  },
+  "eslint.validate": ["javascript", "vue"],
+  "tailwindCSS.codeActions": false,
+  "tailwindCSS.validate": false,
+  "tailwindCSS.colorDecorators": false,
+  "typescript.validate.enable": false,
+  "cursor-retrieval.canAttemptGithubLogin": false,
+  "vue.codeActions.enabled": false,
+  "eslint.codeActionsOnSave.mode": "problems",
+  "eslint.codeActionsOnSave.rules": null,
+  "cSpell.words": ["nuxt", "vlancer"],
+  "kiroAgent.configureMCP": "Disabled",
+  "markdown-mermaid.darkModeTheme": "dark",
+  "markdown-mermaid.lightModeTheme": "default",
+  "nuxt.isNuxtApp": false
+  //////////////////////////////////////////////////
+}
